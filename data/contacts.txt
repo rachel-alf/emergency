@@ -1,0 +1,18 @@
+# Daftar Kontak Darurat Indonesia
+
+## Layanan Utama
+Polisi: 110
+Ambulans: 118/119
+Pemadam Kebakaran: 113
+SAR Nasional: 115
+
+## Layanan Khusus
+Call Center COVID-19: 119
+Kementerian Kesehatan: 1500-567
+Layanan Psikologi: 119 ext 8
+Badan Meteorologi: 021-6546318
+
+## Layanan Regional
+DKI Jakarta Emergency: 112
+Bali Emergency: 112
+Surabaya Emergency: 112
