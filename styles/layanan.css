@@ -70,7 +70,7 @@
 .service-card h3 {
   font-size: 1.5rem;
   color: #1f2937;
-  margin-bottom: 15px;
+  /* margin-bottom: 15px; */
   font-weight: 600;
 }
 
@@ -318,13 +318,15 @@
 .service-icon {
   font-size: 4rem;
   margin-bottom: 25px;
-  display: block;
+  /* display: block; */
+  text-align: center;
+  width: auto;
 }
 
 .service-card h3 {
   font-size: 1.5rem;
   color: #1f2937;
-  margin-bottom: 15px;
+  /* margin-bottom: 15px; */
   font-weight: 600;
 }
 

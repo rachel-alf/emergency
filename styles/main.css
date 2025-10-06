@@ -5,6 +5,11 @@
   box-sizing: border-box;
 }
 
+html {
+  overflow-y: scroll; /* Always show scrollbar space */
+  max-width: 100%;
+}
+
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   line-height: 1.6;
@@ -17,6 +22,7 @@ body {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 20px;
+  width: 100%;
 }
 
 /* Navigation */
@@ -38,6 +44,7 @@ body {
   justify-content: space-between;
   align-items: center;
   height: 70px;
+  /* width: 100%; */
 }
 
 .logo {
@@ -60,6 +67,7 @@ body {
 
 .nav-menu {
   display: flex;
+  justify-content: flex-end;
   list-style: none;
   gap: 30px;
 }
@@ -74,6 +82,89 @@ body {
 .nav-link:hover,
 .nav-link.active {
   color: #dc2626;
+}
+
+/* Hamburger Menu - Pure CSS */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background-color: #333;
+  border-radius: 3px;
+  transition: all 0.3s ease;
+}
+
+/* Hidden checkbox for toggle */
+#menu-toggle {
+  display: none;
+}
+
+/* Mobile Styles */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-menu {
+    position: fixed;
+    left: -100%;
+    top: 70px;
+    flex-direction: column;
+    background-color: rgba(255, 255, 255, 0.98);
+    width: 100%;
+    text-align: center;
+    transition: left 0.3s ease;
+    box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+    padding: 20px 0;
+    gap: 0;
+  }
+
+  /* Show menu when checkbox is checked */
+  #menu-toggle:checked ~ .nav-menu {
+    left: 0;
+  }
+
+  /* Animate hamburger when checked */
+  #menu-toggle:checked ~ .hamburger span:nth-child(1) {
+    transform: rotate(45deg) translate(7px, 7px);
+  }
+
+  #menu-toggle:checked ~ .hamburger span:nth-child(2) {
+    opacity: 0;
+  }
+
+  #menu-toggle:checked ~ .hamburger span:nth-child(3) {
+    transform: rotate(-45deg) translate(7px, -7px);
+  }
+
+  .nav-menu li {
+    margin: 0;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 15px;
+    width: 100%;
+  }
+}
+
+/* Show hamburger only on mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex; /* Show on mobile */
+  }
+
+  .nav-menu {
+    display: none; /* Hide regular menu on mobile */
+    /* Add your mobile menu styles here */
+  }
 }
 
 /* Hero Section */
@@ -167,7 +258,8 @@ body {
 .contact-icon {
   width: 80px;
   height: 80px;
-  filter: brightness(0) invert(1);
+  filter: brightness(0.7) invert(0.2);
+  filter: drop-shadow(21px 19px 21px #000000);
 }
 
 .contact-body {
@@ -211,6 +303,12 @@ body {
 }
 .sar-bg {
   background: #10b981;
+}
+.traffic-bg {
+  background: #800080;
+}
+.disaster-bg {
+  background: #964b00;
 }
 
 /* Footer */
